@@ -1,0 +1,11 @@
+.dropdown{
+    display: inline-block;/*show on desktop*/
+    
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    min-width: 300px;
+
+}
